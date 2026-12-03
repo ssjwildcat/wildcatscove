@@ -27,30 +27,24 @@ function headerHTML() {
       <!-- =============================================== -->
 
       <header>
+
       <div class="header-image">
       <img src="/img/banner.jpg" alt="a night sky with two moons, a larger rocky one and a smaller planet one, many stars and galaxies" />
       </div>
 
       <div class="header-content">
 	        
-	    <!-- NAVIGATION -->
-	      <nav>
-	        <ul>
-            <li><a href="/index">Main Home</a></li>
-	          <li><a href="/world">Cosmotalia Home</a></li>
-	          <li><a href="/world/godsandspirits">Gods & Spirits</a></li>
-				    <li><a href="/world/map">Maps</a></li>
-	          <li><a href="/world/magic">Magic</a></li>
-				    <li><a href="/world/critters">Creatures, Beasts & Monsters</a></li>
-	          <li><a href="/world/groups">Groups</a></li>
-            </ul>
-	      </nav>
+	    <div class="header-nav">
+	      <a href="/world"><span class="navbutton">Home</span></a>
+        <a href="/world/map"><span class="navbutton">Map</span></a>
+        <a href="/world/godsandspirits"><span class="navbutton">Gods</span></a>
+        <a href="/world/critters"><span class="navbutton">Creatures</span></a>
+        <a href="/world/magic"><span class="navbutton">Magic</span></a>
+        <a href="/world/groups"><span class="navbutton">Groups</span></a>
+      </div>
         	
       </div>
       </header>
-
-	  
-	
       `;
 }
 

@@ -1,0 +1,22 @@
+@media (max-width: 1100px) {
+
+/* REFERENCE IMAGES */
+.map {
+    display: none;
+    width: 75%;
+    overflow: auto;
+    margin: 10px;
+}
+
+}
+
+@media (min-width: 1100px) {
+.map-mobile {
+    display: none;
+    width: 10%;
+    overflow: auto;
+    margin: 10px;
+}
+
+}
+

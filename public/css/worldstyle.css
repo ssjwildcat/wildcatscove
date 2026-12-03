@@ -1,5 +1,15 @@
 /* FONT IMPORT */
-@import url('https://fonts.googleapis.com/css2?family=Oldenburg&display=swap');/* -------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Oldenburg&display=swap');
+
+@font-face {
+    font-family: Handwriting;
+    src: url("/public/fonts/Handwriting-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* -------------------------------------------------------- */
 /* VARIABLES */
 /* -------------------------------------------------------- */
 
@@ -67,10 +77,6 @@ mark {
 }
 
 /* Links: */
-a {
-    text-decoration: underline;
-}
-
 a,
 a:visited {
     color: var(--link-color);
@@ -117,8 +123,7 @@ header {
 }
 
 .header-content {
-    padding: var(--padding);
-
+    padding: 20px;
 }
 
 .header-title {
@@ -130,7 +135,16 @@ header {
 
 .header-image img {
     width: 100%;
-    height: auto;
+}
+
+.header-nav {
+    font-family: var(--heading-font);
+    font-size: 1.3em;
+    font-weight: bold;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
 }
 
 /* -------------------------------------------------------- */
@@ -253,7 +267,6 @@ header nav ul li:focus-within ul {
 
 header nav ul li strong {
     color: var(--link-color);
-    text-decoration: underline;
     font-weight: normal;
 }
 
@@ -279,7 +292,7 @@ main a:visited {
 main a:hover,
 main a:focus {
     color: var(--link-color-hover);
-    text-decoration-style: wavy;
+    text-decoration-style: none;
 }
 
 main p,
@@ -480,11 +493,11 @@ main h6 {
 
 .infocolumns {
     display: flex;
-    justify-content: space-between;
     flex-direction: row;
-    gap: 28px;
+    gap: 5px;
     overflow: auto;
     border: solid rgba(0, 0, 0, 0.5) 2px;
+    margin: 5px;
 }
 
 .infocolumns img {
@@ -564,14 +577,68 @@ main h6 {
 
 /* REFERENCE IMAGES */
 
-  .refimg {
-      flex-wrap: wrap;
+.refimg {
+    flex-wrap: wrap;
   }
 
-  .refimg img {
-      height: 50%;
-      width: 50%;
+.refimg img {
+    height: 50%;
+    width: 50%;
   }
+
+/* Profile */
+.profile {
+  width: 35%;
+  height: 35%;
+  vertical-align: center;
+  text-align: center;
+  float: left;
+  padding: 12px;
+}
+
+.profile img {
+    width: 75%;
+    height: 75%;
+    justify-content: center;
+    align-items: center;
+    object-fit: none;
+}
+
+/* Nav Buttons */
+
+.navbutton {
+	background:linear-gradient(to bottom, #e033ff 5%, #3a185c 100%);
+	background-color:#e033ff73;
+	border-radius:28px;
+	display:inline-block;
+	cursor:pointer;
+	color:#e4b5e7;
+	font-family: Courier New;
+	font-size: 1.15rem;
+	padding: 0.5em 1.5em;
+    margin-bottom: 0.5em;
+    text-decoration: none;
+	text-shadow:5px 4px 3px #283966;
+    background-image: url("https://64.media.tumblr.com/6720afe4b23fff20fb0a55a8733db945/147bfebdf112f180-c6/s400x600/b6f51cddbdd98ddab9e322b88807158dac343608.gif");
+    background-blend-mode: lighten;
+}
+
+.navbutton:hover {
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.4);
+    transform: translateY(-3px);
+}
+
+/* Nav Overlay */
+
+.navoverlay {
+    position: absolute;
+    z-index: 999;
+    top: 270px;
+}
+
+.navoverlay:hover {
+    transform: translateY(-1px);
+}
 
 
 /* -------------------------------------------------------- */
@@ -605,7 +672,7 @@ main h6 {
 /* -------------------------------------------------------- */
 
 /* CSS Code for devices < 800px */
-@media (max-width: 800px) {
+@media (max-width: 700px) {
     body {
       font-size: 14px;
   }
@@ -649,5 +716,16 @@ main h6 {
   #skip-to-content-link {
       font-size: 1rem;
   }
+
+/* Profile */
+.profile {
+  width: 100%;
+  padding: 20px;
+}
+
+/* Nav Button */
+.navbutton {
+    font-size: 1rem;
+}
 }
 
