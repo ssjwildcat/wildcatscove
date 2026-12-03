@@ -11,11 +11,9 @@
 }
 
 @media (min-width: 1100px) {
-.map-mobile {
+.map-m {
     display: none;
-    width: 10%;
-    overflow: auto;
-    margin: 10px;
+    width: 200px;
 }
 
 }
