@@ -34,12 +34,12 @@ function headerHTML() {
 
         <div class="header-content">
           <div class="header-nav">
-          <span class="frutiger-aero-button small"><a href="/index">Home</a></span>
-          <span class="frutiger-aero-button small"><a href="/about">About</a></span>
-          <span class="frutiger-aero-button small"><a href="/graphics">Graphics</a></span>
-          <span class="frutiger-aero-button small"><a href="/writing">Writing</a></span>
-          <span class="frutiger-aero-button small"><a href="/world">Cosmotalia</a></span>
-          <span class="frutiger-aero-button small"><a href="/ocs">Characters</a></span>
+          <a href="/index"><span class="frutiger-aero-button small">Home</span></a>
+          <a href="/about"><span class="frutiger-aero-button small">About</span></a>
+          <a href="/graphics"><span class="frutiger-aero-button small">Graphics</span></a>
+          <a href="/writing"><span class="frutiger-aero-button small">Writing</span></a>
+          <a href="/world"><span class="frutiger-aero-button small">Cosmotalia</span></a>
+          <a href="/ocs"><span class="frutiger-aero-button small">Characters</span></a>
           </div>
         </div>
         
