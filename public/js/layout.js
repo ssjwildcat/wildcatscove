@@ -28,13 +28,12 @@ function headerHTML() {
 
       <header>
 
-        <div class="header-content">
-	        <div class="header-title"><img src="https://file.garden/aWWU1egoWxmNHEDn/headerdivider.png"> Wildcat's Cove <img src="https://file.garden/aWWU1egoWxmNHEDn/headerdivider.png"></div>
+        <div class="header-image">
+          <a href="/index"><img src="https://file.garden/aWWU1egoWxmNHEDn/tropical_header.jpg"></a>
         </div>
 
         <div class="header-content">
           <div class="header-nav">
-          <a href="/index"><button class="frutiger-aero-button small">Home</button></a>
           <a href="/about"><button class="frutiger-aero-button small">About</button></a>
           <a href="/graphics"><button class="frutiger-aero-button small">Graphics</button></a>
           <a href="/writing"><button class="frutiger-aero-button small">Writing</button></a>
