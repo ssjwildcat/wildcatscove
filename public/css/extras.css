@@ -1,6 +1,12 @@
+/* CENTERED */
+
+.centered {
+    text-align: center;
+}
+
 @media (max-width: 1100px) {
 
-/* REFERENCE IMAGES */
+/* COSMOTALIA MAP */
 .map {
     display: none;
     width: 75%;
@@ -10,6 +16,7 @@
 
 }
 
+/* COSMOTALIA MAP */
 @media (min-width: 1100px) {
 .map-m {
     display: none;

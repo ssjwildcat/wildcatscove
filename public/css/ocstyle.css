@@ -584,12 +584,6 @@ html, body
   background-color: #8c73ae;
 }
 
-/* CENTERED */
-
-.centered {
-    text-align: center;
-}
-
 /* PHOTO CONTAINER */
 
 .photo-container {
@@ -618,12 +612,18 @@ html, body
     text-align: center;
 }
 
-/*Overlay Icon */
+/* Overlay Icon */
 .overlay {
     position: absolute;
     z-index: 999;
     right: -40px;
     top: -35px;
+}
+
+/* Main Page Sidebar Stamps */
+.sidebar-stamps {
+    padding-top: 1em;
+    text-align: center;
 }
 
 /* Responsive styles */
@@ -639,6 +639,11 @@ html, body
             display: none;
         }
     }
+
+.sidebar-stamps {
+    display: none;
+}
+
     
 }
 
