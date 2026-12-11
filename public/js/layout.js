@@ -65,7 +65,7 @@ function headerHTML() {
 
       <div class="sidebar-segment">
       <h3>Last Update</h4>
-      <p>11/21/2026: Even more odds and ends; including code organizing and finally got the galleries for all the current OCs updated!</p>
+      <p>12/11/2026: You might have noticed me tinkering off and on but here's a noteworthy update! <a href="/ocs/rpverse/liam">Liam</a> (and all his associated AU pages) have gotten their overhaul!</p>
       <a href="/changelog">All Updates</a>
       </div>
 

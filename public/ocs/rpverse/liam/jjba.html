@@ -17,9 +17,6 @@
 <main>
     <div id="container">
 
-    <button class="ocbutton" onclick="opensection('abt')">Main</button>
-    <button class="ocbutton" onclick="opensection('g')">Gallery</button>
-
     <h1>Liam Piccoli 「Paranoid Android」</h1>
 
     <div id="abt" class="section">
@@ -63,8 +60,6 @@
                 </tr>
             </table>
         </div>
-
-        <div id="toc"></div>
         
         <div id="contents">     
 
@@ -92,13 +87,13 @@
         </div>
         <hr>
 
-        <div id="g" class="section" style="display: none;">
         <h2>Gallery</h2>
         <gallery-grid>
             <img desc="Reference" thumb="https://file.garden/aWWU1egoWxmNHEDn/gallery%20icons/rpverse/liam/icons_refs_liam_jjba.jpg" src="https://f2.toyhou.se/file/f2-toyhou-se/images/71575227_V6RPAR5OB5jQTQF.png">
             <img desc="Icon" src="https://f2.toyhou.se/file/f2-toyhou-se/images/71575202_v3kWQEdKNPGkMGi.png">
         </gallery-grid>
-        </div>
+
+        <script src="../../../js/gallery-grid.js"></script>
 
         </div>
     </div>
@@ -111,27 +106,32 @@
         <a href="/index.html">Home</a>
         <a href="/ocs">All OCs</a>
         <a href="/ocs/rpverse">RPVerse</a>
-        <a href="ocs/rpverse/liam">Main</a>
+        <a href="/ocs/rpverse/liam">Main</a>
+
+        <div class="photo-container">
+            <img src="https://images.unsplash.com/photo-1738785282727-34e1cbed3b87?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+        </div>
+
+        <div class="photo-container">
+            <img src="https://images.unsplash.com/photo-1609496242161-4f5f1f824519?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+        </div>
+
+        <div class="photo-container">
+            <img src="https://images.unsplash.com/photo-1557767536-d4e4e635cf08?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+        </div>
+
     </div>
 
 </body>
 </html>
 
-        <!-- =============================================== -->
-        <!-- SCRIPTS -->
-        <!-- =============================================== -->
+<!--CREDITS
 
-<!-- Don't touch this, it makes the table of contents work, as per: https://stackoverflow.com/questions/187619/is-there-a-javascript-solution-to-generating-a-table-of-contents-for-a-page </-->
+Base Layout edited from: https://44x50.neocities.org/
+Gallery Grid: https://espy.world/gallery-grid
+Header: https://unsplash.com/photos/blue-and-green-abstract-painting-pfX-GsJMtDY
+Sidebar Photo 1: https://unsplash.com/photos/a-black-bird-sitting-on-top-of-a-tree-branch-ytOgoNFecq0
+Sidebar Photo 2: https://unsplash.com/photos/green-and-white-exit-sign--qCZyWrv7_s
+Sidebar Photo 3: https://unsplash.com/photos/an-owls-eye-is-seen-through-the-bark-of-a-tree-8-lHsNDgfP4
 
-<script src="../../../js/gallery-grid.js"></script>
-
-<script>
-  function opensection(sectionName) {
-  var i;
-  var x = document.getElementsByClassName("section");
-  for (i = 0; i < x.length; i++) {
-    x[i].style.display = "none";
-  }
-  document.getElementById(sectionName).style.display = "block";
-}
-</script>
+-->
