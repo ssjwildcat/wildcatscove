@@ -17,6 +17,9 @@
 <main>
     <div id="container">
 
+    <button class="ocbutton" onclick="opensection('abt')">Main</button>
+    <button class="ocbutton" onclick="opensection('gallery')">Gallery</button>
+
     <h1>Liam Piccoli 「Paranoid Android」</h1>
 
     <div id="abt" class="section">
@@ -60,8 +63,6 @@
                 </tr>
             </table>
         </div>
-
-        <div id="toc"></div>
         
         <div id="contents">     
 
@@ -79,7 +80,7 @@
         <p>Paranoid Android (though sometimes referred to as simply ‘Paranoid’) is a massive cyborg bird Stand. It’s an aggressive and twitchy Stand with a wealth of weapons, such as its spear-like beak, teeth, claws and razor sharp wings. While it is a formidable Stand that can manifest within 6 feet (or 2 meters) of Liam to fight, it’s true ability is also dangerous. Within a 30 feet (or just over 9 meters) radius around Liam, Paranoid Android can cause all others to violently hallucinate terrifying visions. While it is a formidable Stand, Liam struggles to control it under extreme duress and thus, is reluctant to use it.</p>
         <p>Paranoid Android interacts in a curious way with Electric Friend, the latter able to plug its plug-like tail into a port on Paranoid Android’s chest. When this happens, Paranoid’s speed and strength are augmented and Electric Friend can help guide Paranoid. Visually, the pair switch color highlights, with Paranoid’s red highlights turning green and Electric Friend’s green highlights turning red. Before initiating, the twins must be in complete agreement and “in-tune” with the other. This isn’t an ability the twins can use often however, as they become exhausted after the pair disconnect, leaving them vulnerable. </p>
 
-        <a href="#"><h2>Relationships</h2></a>
+        <h2>Relationships</h2>
         <div class="relationcontainer">
         <div class="relationbox" style="background-color: darkgreen;">
             <img src="https://f2.toyhou.se/file/f2-toyhou-se/images/71617132_jiQ9UXWxFDPvs6O.png" height="200px" width="200px" style="border-radius:15px;">
@@ -89,11 +90,12 @@
         </div>
         <hr>
 
-        <a href="#"><h2>Gallery</h2></a>
+        <div id="gallery" class="section" style="display: none;">
         <gallery-grid>
             <img desc="Reference" thumb="https://file.garden/aWWU1egoWxmNHEDn/gallery%20icons/rpverse/liam/icons_refs_liam_jjba.jpg" src="https://f2.toyhou.se/file/f2-toyhou-se/images/71575227_V6RPAR5OB5jQTQF.png">
             <img desc="Icon" src="https://f2.toyhou.se/file/f2-toyhou-se/images/71575202_v3kWQEdKNPGkMGi.png">
         </gallery-grid>
+        </div>
 
         </div>
     </div>
@@ -109,64 +111,8 @@
         <a href="ocs/rpverse/liam">Main</a>
     </div>
 
+</body>
+
 <script src="../../../js/gallery-grid.js"></script>
 
-</body>
 </html>
-
-        <!-- =============================================== -->
-        <!-- SCRIPTS -->
-        <!-- =============================================== -->
-
-<!-- Don't touch this, it makes the table of contents work, as per: https://stackoverflow.com/questions/187619/is-there-a-javascript-solution-to-generating-a-table-of-contents-for-a-page </-->
-<script>
-window.onload = function () {
-    var toc = "";
-    var level = 0;
-
-    document.getElementById("contents").innerHTML =
-        document.getElementById("contents").innerHTML.replace(
-            /<h([\d])>([\s\S]*?)<\/h\1>/gi,
-            function (str, openLevel, innerHtml) {
-                openLevel = parseInt(openLevel);
-
-                if (openLevel > level) {
-                    toc += (new Array(openLevel - level + 1)).join("<ol>");
-                } else if (openLevel < level) {
-                    toc += (new Array(level - openLevel + 1)).join("</ol>");
-                }
-
-                level = openLevel;
-
-                var tempDiv = document.createElement("div");
-                tempDiv.innerHTML = innerHtml;
-                var plainText = tempDiv.textContent || tempDiv.innerText || "";
-
-                var anchor = plainText.trim()
-                    .replace(/\s+/g, "_")
-                    .replace(/[^\w\-]/g, "");
-
-                toc += "<li><a href=\"#" + anchor + "\">" + plainText + "</a></li>";
-
-                return "<h" + openLevel + " id=\"" + anchor + "\">" + innerHtml + "</h" + openLevel + ">";
-            }
-        );
-
-    if (level) {
-        toc += (new Array(level + 1)).join("</ol>");
-    }
-
-    document.getElementById("toc").innerHTML += toc;
-};
-</script>
-
-<script>
-  function opensection(sectionName) {
-  var i;
-  var x = document.getElementsByClassName("section");
-  for (i = 0; i < x.length; i++) {
-    x[i].style.display = "none";
-  }
-  document.getElementById(sectionName).style.display = "block";
-}
-</script>
