@@ -17,10 +17,6 @@
 <main>
     <div id="container">
 
-    <div class="w3-bar w3-black">
-      <button class="ocbutton"><a href="https://www.pexels.com/photo/black-outdoor-pedestal-lamp-near-coaster-train-rail-92248/">Header Credit</a></button>
-    </div>
-
     <h1>Luigi Piccoli</h1>
 
     <div id="abt" class="section">
@@ -79,16 +75,14 @@
         <p>LP would use his knack for computers and learn to code traditionally, becoming a freelance coder.</p>   
 
         <a href="#"><h2>Gallery</h2></a>
-        <div id="ocgallery2">
-        <div class="item"><a href="https://f2.toyhou.se/file/f2-toyhou-se/images/63973548_89E6upPhdpdOuIw.png" target="_blank"><img src="https://file.garden/aWWU1egoWxmNHEDn/gallery%20icons/rpverse/lp/icons_refs_luigi.jpg"></a>
-        <p>Main Reference</p></div>
-        <div class="item"><a href="https://f2.toyhou.se/file/f2-toyhou-se/images/64017813_WdRavYWhqbxvPzw.png" target="_blank"><img src="https://file.garden/aWWU1egoWxmNHEDn/gallery%20icons/rpverse/lp/icons_refs_luigi2.jpg"></a>
-        <p>Outfit Reference</p></div>
-        <div class="item"><a href="https://f2.toyhou.se/file/f2-toyhou-se/images/53603371_IUZWJn6zwjNxaiw.png" target="_blank"><img src="https://f2.toyhou.se/file/f2-toyhou-se/images/53603371_IUZWJn6zwjNxaiw.png"></a>
-        <p>Icon</p></div>
-        <div class="item"><a href="https://file.toyhou.se/images/10271998_dYQSxkS8nIoTYKj.png" target="_blank"><img src="https://file.garden/aWWU1egoWxmNHEDn/gallery%20icons/rpverse/lp/icons_artbyme_luigi.jpg"></a>
-        <p>[BLOOD] 10/27/2018; Swap AU featuring a cyber demon Liam and a human LP</p></div>
-        </div>
+        <gallery-grid maxperpage="4">
+            <img desc="Main Reference" thumb="https://file.garden/aWWU1egoWxmNHEDn/gallery%20icons/rpverse/lp/icons_refs_luigi.jpg" src="https://f2.toyhou.se/file/f2-toyhou-se/images/63973548_89E6upPhdpdOuIw.png">
+            <img desc="Outfit Reference" thumb="https://file.garden/aWWU1egoWxmNHEDn/gallery%20icons/rpverse/lp/icons_refs_luigi2.jpg" src="https://f2.toyhou.se/file/f2-toyhou-se/images/64017813_WdRavYWhqbxvPzw.png">
+            <img desc="Icon" src="https://f2.toyhou.se/file/f2-toyhou-se/images/53603371_IUZWJn6zwjNxaiw.png">
+            <img desc="[BLOOD] 10/27/2018; Swap AU featuring a cyber demon Liam and a human LP" thumb="" src="https://file.toyhou.se/images/10271998_dYQSxkS8nIoTYKj.png">
+        </gallery-grid>
+
+        <script src="../../../js/gallery-grid.js"></script>
 
         </div>
     </div>
@@ -102,6 +96,18 @@
         <a href="/ocs">All OCs</a>
         <a href="/ocs/rpverse">RPVerse</a>
         <a href="ocs/rpverse/lp">Main</a>
+
+        <div class="photo-container">
+            <img src="URL">
+        </div>
+
+        <div class="photo-container">
+            <img src="URL">
+        </div>
+
+        <div class="photo-container">
+            <img src="URL">
+        </div>
     </div>
 
 </body>
@@ -163,3 +169,14 @@ window.onload = function () {
   document.getElementById(sectionName).style.display = "block";
 }
 </script>
+
+<!--CREDITS
+
+Base Layout edited from: https://44x50.neocities.org/
+Gallery Grid: https://espy.world/gallery-grid
+Header: https://www.pexels.com/photo/black-outdoor-pedestal-lamp-near-coaster-train-rail-92248/
+Sidebar Photo 1: 
+Sidebar Photo 2: 
+Sidebar Photo 3: 
+
+-->
