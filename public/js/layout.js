@@ -65,7 +65,7 @@ function headerHTML() {
 
       <div class="sidebar-segment">
       <h3>Last Update</h4>
-      <p>12/16/2026: Finally uploaded more fic, this time my older FNAF AU, <a href="/writing/rabbithole">The Rabbit Hole</a>!</p>
+      <p>12/19/2026: Today I finished rehauling an OC page, this time <a href="/ocs/rpverse/lp">LP</a> and all his associated pages!</p>
       <a href="/changelog">All Updates</a>
       </div>
 
